@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Layanan Informasi Akademik — Dei</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+      globalThis.tailwind = globalThis.tailwind || {};
+      globalThis.tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              'ink-chrome': '#111113',
+              'on-ink-chrome': '#FFFFFF',
+              'ink-muted': '#9E9FA3',
+              'canvas-alabaster': '#F7F7F5',
+              'on-canvas-alabaster': '#181D1A',
+              'sidebar-cream': '#FAFAF8',
+              'on-sidebar-cream': '#181D1A',
+              'muted-pill': '#ECECE9',
+              'on-muted-pill': '#525552',
+              'mint': '#CCF3D0',
+              'on-mint': '#0D2412',
+              'lavender': '#EBD7FF',
+              'on-lavender': '#1F1033',
+              'sky': '#DFF4FC',
+              'on-sky': '#11181C',
+              'butter': '#FCEEC5',
+              'on-butter': '#29210B',
+              'rose': '#F9C6DC',
+              'on-rose': '#2B111C',
+              'connector-green': '#8ED894',
+              'light-primary': '#096444',
+              'light-on-surface': '#181D1A',
+              'light-on-surface-variant': '#4B504C',
+              'light-outline-variant': '#E3E3DF',
+              'light-surface-container-lowest': '#FFFFFF',
+              'light-surface-container-highest': '#E0E3DF',
+            },
+            borderRadius: {
+              sm: '8px',
+              DEFAULT: '12px',
+              md: '16px',
+              lg: '20px',
+              xl: '24px',
+              full: '9999px',
+            },
+            spacing: {
+              xs: '4px',
+              sm: '8px',
+              md: '12px',
+              lg: '16px',
+              xl: '20px',
+              '2xl': '24px',
+              '3xl': '32px',
+            },
+            fontFamily: {
+              display: ['"Google Sans"', '"Plus Jakarta Sans"', 'sans-serif'],
+              headline: ['"Google Sans"', '"Plus Jakarta Sans"', 'sans-serif'],
+              title: ['"Google Sans"', '"Plus Jakarta Sans"', 'sans-serif'],
+              body: ['"Google Sans"', '"Plus Jakarta Sans"', 'sans-serif'],
+              label: ['"Google Sans"', '"Plus Jakarta Sans"', 'sans-serif'],
+              mono: ['"Red Hat Mono"', 'monospace'],
+            },
+            fontSize: {
+              'display-md': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+              'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+              'headline-lg': ['26px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '700' }],
+              'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+              'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+              'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+              'body-md': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+              'body-sm': ['12px', { lineHeight: '17px', letterSpacing: '0px', fontWeight: '400' }],
+              'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+              'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+              'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.1px', fontWeight: '500' }],
+            },
+          },
+        },
+      };
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Red+Hat+Mono:wght@500&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet" />
+    <style>
+      .material-symbols-outlined {
+        display: inline-block;
+        width: 1em;
+        height: 1em;
+        line-height: 1 !important;
+        box-sizing: content-box;
+        overflow: hidden;
+        white-space: nowrap;
+        direction: ltr;
+        vertical-align: middle;
+      }
+    </style>
+  </head>
+  <body class="bg-canvas-alabaster text-light-on-surface font-body antialiased m-0 p-0">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+
